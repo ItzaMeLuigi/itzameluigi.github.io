@@ -3,40 +3,57 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ItzaMeLuigi</title>
-  <style>
-* { box-sizing: border-box; }
-body {
-  margin: 0 auto;
-  padding: clamp(44px, 10vh, 96px) 24px;
-  max-width: 620px;
-  background: #18171e;
-  color: #f4f1ed;
-  font: 17px/1.6 system-ui, sans-serif;
-}
-h1, h2 { line-height: 1.2; letter-spacing: -.03em; }
-h1 { font-size: 32px; margin: 0 0 22px; }
-h2 { font-size: 21px; margin: 32px 0 8px; }
-p { margin: 8px 0; color: #d1ced7; }
-a { color: #79e4c6; text-underline-offset: 4px; }
-a:hover { color: white; }
-section { margin-top: 32px; border-top: 1px solid #3b3944; }
-  </style>
+  <meta name="color-scheme" content="dark light">
+  <title>ItzaMeLuigi · Indie mobile games</title>
+  <meta name="description" content="Explore oversatur8 and Endless Eternity, two indie mobile games by ItzaMeLuigi. Check each game’s status and learn more about the projects!">
+  <link rel="canonical" href="https://itzameluigi.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ItzaMeLuigi">
+  <meta property="og:url" content="https://itzameluigi.github.io/">
+  <meta property="og:title" content="ItzaMeLuigi · Making games">
+  <meta property="og:description" content="I’m working on oversatur8 and Endless Eternity.">
+  <meta property="og:image" content="https://itzameluigi.github.io/assets/games.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ItzaMeLuigi’s mobile games, oversatur8 and Endless Eternity, with their app icons.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="./assets/green-hat.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./brand.js" defer></script>
 </head>
 <body>
-<main>
-  <h1>ItzaMeLuigi</h1>
-  <p>I make indie games for mobile.</p>
-  <section id="oversatur8">
-    <h2>oversatur8</h2>
-    <p>Bounce through enemies, collect perks, and keep the arena from filling up for eight minutes.</p>
-    <p>Currently in testing on Android.</p>
-    <p><a href="./oversatur8/privacy/">Privacy Policy</a></p>
-  </section>
-  <section id="support">
-    <h2>Support</h2>
-    <p>For questions, feedback, or bug reports, email <a href="mailto:itzameluigidev@gmail.com">itzameluigidev@gmail.com</a>.</p>
-  </section>
-</main>
+  <main>
+    <header>
+      <h1>ItzaMeLuigi</h1>
+      <p class="meta">Making games.</p>
+    </header>
+
+    <section class="game" id="oversatur8">
+      <img class="icon" src="./assets/oversatur8.png" width="80" height="80" alt="">
+      <div>
+        <h2 class="brand">oversatur<span>8</span></h2>
+        <p class="status testing">Android · In testing</p>
+      </div>
+      <p>Bounce through enemies, collect perks, and keep the arena from filling up for eight minutes.</p>
+      <p><a href="./oversatur8/privacy/">Privacy Policy</a></p>
+    </section>
+
+    <section class="game" id="endless-eternity">
+      <img class="icon" src="./assets/endless-eternity.png" width="80" height="80" alt="">
+      <div>
+        <h2>Endless Eternity</h2>
+        <p class="status">In development</p>
+      </div>
+      <p>A Touhou Project fangame that combines classic danmaku gameplay with roguelite mechanics.</p>
+      <p><a class="reddit" href="https://www.reddit.com/r/EndlessEternity/">Development Log</a></p>
+    </section>
+
+    <section id="support">
+      <h2>Community &amp; Support</h2>
+      <p><a class="discord" href="https://discord.gg/e6XNFRapys">Join my Discord</a> for development updates, feedback, and playtesting.</p>
+      <p>For questions or bug reports, email <a href="mailto:itzameluigidev@gmail.com">itzameluigidev@gmail.com</a>.</p>
+    </section>
+  </main>
+  <footer>© 2026 ItzaMeLuigi</footer>
 </body>
 </html>

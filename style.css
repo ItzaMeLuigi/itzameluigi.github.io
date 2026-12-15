@@ -1,0 +1,176 @@
+:root {
+  color-scheme: dark;
+  --bg: #17161d;
+  --fg: #e4e2e4;
+  --head: #fff9ed;
+  --muted: #bdbbc8;
+  --rule: #45424d;
+  --link: #88e6cb;
+  --accent: #ffc784;
+  --testing: #8eb0ff;
+  --released: #75df98;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --bg: #faf9f5;
+    --fg: #333139;
+    --head: #18171d;
+    --muted: #5f5a66;
+    --rule: #d2cfd0;
+    --link: #006258;
+    --accent: #954312;
+    --testing: #315ec3;
+    --released: #20753e;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 1.0625rem/1.62 system-ui, -apple-system, "Segoe UI", sans-serif;
+  overflow-wrap: anywhere;
+}
+
+main, footer {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding-inline: clamp(1.2rem, 5vw, 2.2rem);
+}
+
+main { padding-top: clamp(1.5rem, 5vw, 3.8rem); }
+footer { padding-block: 1.25rem 2rem; font-size: .875rem; color: var(--muted); }
+
+header, section {
+  padding-bottom: 1.7rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+section { padding-top: 1.65rem; scroll-margin-top: .4rem; }
+p, ul { margin: .85rem 0 0; }
+
+h1, h2 {
+  margin: 0;
+  color: var(--head);
+  line-height: 1.15;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+
+h1 { font-size: clamp(2.45rem, 8.6vw, 3.75rem); }
+h2 { font-size: clamp(1.4rem, 5.2vw, 1.7rem); }
+
+.game h2, .brand {
+  font-size: 1.5rem;
+  color: var(--head);
+  letter-spacing: -.025em;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.game {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 1.25rem;
+  align-items: center;
+}
+
+.icon {
+  display: block;
+  border-radius: 22%;
+}
+
+#endless-eternity .icon { background: white; }
+.game > p { grid-column: 2; text-wrap: balance; }
+.status {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin-top: .5rem;
+  color: var(--muted);
+  font-size: .93rem;
+}
+
+.status::before {
+  content: "";
+  width: .5rem;
+  height: .5rem;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.testing::before { background: var(--testing); }
+.released::before { background: var(--released); }
+.on-hold::before { background: var(--muted); }
+
+@media (max-width: 34rem) {
+  .game { column-gap: .9rem; }
+  .icon { width: 3.5rem; height: 3.5rem; }
+  .game h2 { font-size: 1.35rem; }
+  .game > p { grid-column: 1 / -1; }
+}
+
+a.brand { display: inline-block; text-decoration: none; }
+a.brand:hover { text-decoration: underline; }
+.brand span { color: var(--ball-dark, #53f8cc); }
+@media (prefers-color-scheme: light) {
+  .brand span { color: var(--ball-light, #007563); }
+}
+.brand + h1 { margin-top: 1.6rem; }
+
+.meta {
+  margin-top: .55rem;
+  font-size: .93rem;
+  color: var(--muted);
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: .18em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+
+.discord, .reddit { white-space: nowrap; }
+.discord::before, .reddit::before {
+  content: "";
+  display: inline-block;
+  width: 1.2em;
+  height: 1.2em;
+  margin-right: .35em;
+  vertical-align: -.28em;
+  background: center / contain no-repeat;
+}
+
+.discord::before { background-image: url("./assets/discord.svg"); }
+.reddit::before { background-image: url("./assets/reddit.svg"); }
+
+@media print {
+  :root {
+    color-scheme: light;
+    --head: #000;
+    --fg: #111;
+    --link: #07493f;
+    --muted: #333;
+    --accent: #333;
+    --bg: white;
+    --rule: #bbb;
+  }
+
+  body { font-size: 10.5pt; }
+  .brand span { color: var(--accent); }
+  main { max-width: none; padding: 0; }
+  footer { display: none; }
+  h1 { font-size: 28pt; }
+  .brand + h1 { margin-top: 10pt; }
+  h2 { font-size: 15pt; break-after: avoid; }
+  header, section { padding: 10pt 0; }
+  p, li { orphans: 3; widows: 3; }
+  p, ul { margin-top: 6pt; }
+}

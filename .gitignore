@@ -1,0 +1,37 @@
+# Local preview and configuration
+/preview.bat
+.env
+.env.*
+!.env.example
+
+# Private keys and signing files
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Local editor settings and caches
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Logs, temporary files and backups
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local GitHub Pages builds
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
