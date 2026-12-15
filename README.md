@@ -1,6 +1,6 @@
 # ItzaMeLuigi
 
-Official website for ItzaMeLuigi’s indie mobile games, **oversatur8** and **Endless Eternity**.
+Official website for ItzaMeLuigi’s games, **oversatur8** and **Endless Eternity**.
 
 [Website](https://itzameluigi.github.io/) · [oversatur8 privacy policy](https://itzameluigi.github.io/oversatur8/privacy/) · [Support](mailto:itzameluigidev@gmail.com)
 
